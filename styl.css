@@ -22,7 +22,7 @@ main {
 section {
     background-color: LightGreen;
     width: 33.3%;
-    height: 695px;
+    height: 550px;
     padding-top: 10px;
     overflow: auto;
 }
@@ -44,7 +44,7 @@ footer {
     padding: 10px;
 }
 section:nth-child(2) img {
-    width: 80%;
+    width: 95%;
     border-radius: 8px;
 }
 section:nth-child(3) img {
