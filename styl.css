@@ -1,0 +1,53 @@
+* {
+    font-family: Helvetica, sans-serif;
+    text-align: center;
+}
+header {
+    background-color: DarkGreen;
+    color: white;
+    padding: 10px;
+}
+nav {
+    background-color: ForestGreen;
+    color: white;
+    padding: 10px;
+}
+nav h2 {
+    display: inline-block;
+    width: 33%;
+}
+main {
+    display: flex;
+}
+section {
+    background-color: LightGreen;
+    width: 33.3%;
+    height: 695px;
+    padding-top: 10px;
+    overflow: auto;
+}
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: auto;
+}
+table, th, td {
+    border: 1px solid DarkGreen;
+}
+section:first-child tr:hover {
+    background-color: ForestGreen;
+    cursor: pointer;
+}
+footer {
+    background-color: DarkGreen;
+    color: white;
+    padding: 10px;
+}
+section:nth-child(2) img {
+    width: 80%;
+    border-radius: 8px;
+}
+section:nth-child(3) img {
+    width: 60%;
+    margin-top: 20px;
+}
